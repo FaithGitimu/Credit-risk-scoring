@@ -3,3 +3,5 @@ cs-training.csv
 cs-test.csv
 .vscode
 credit_risk_clean.csv
+
+notebooks/python_eda.ipynb
